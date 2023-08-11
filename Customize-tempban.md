@@ -1,0 +1,1 @@
+You can customize the time in the `config.yml` file, the time is in hours, default is 4 hours
